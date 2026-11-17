@@ -1,5 +1,5 @@
 Welcome to the Learning-LLMs-Ai wiki!
-first, I wanted to paticipate in an Agentic Ai Course,but I realized it's better to use an LLM course before that,So,It's Day 1 ...
+At first, I wanted to paticipate in an Agentic Ai Course,but I realized it's better to use an LLM course before that,So,It's Day 1 ...
 
 **Course Details:**
 Generative AI Training with Large Language Models (LLM)
