@@ -16,6 +16,13 @@ Video
 *   **Text Generation with Transformers Quiz**
     Quiz
     3 minutes
+.
+.
+
+I'm reading the _**Attention is all you need**_ Article right now.
 
 
-I'm reading the _**Attention is all you need**_ Article right now
+
+Some other articles I WANT TO RAED next days:
+*     History of artificial intelligence
+*     List of large language models
