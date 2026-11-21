@@ -16,3 +16,6 @@ One more day ended doing Ai relates...
 *   **Configuration Parameters Quiz**
     Quiz
     1 minute
+
+
+**I reed a summary of History Of Artificial Intelligence too...**
